@@ -6,7 +6,7 @@ Play any release straight from Discogs Explore. Hover a cover and press play, or
 
 ## Install
 
-Install it from the Chrome Web Store (link coming once the listing is approved), or load it from source:
+Crate isn't in the Chrome Web Store. Load it from source:
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and pick this folder.
